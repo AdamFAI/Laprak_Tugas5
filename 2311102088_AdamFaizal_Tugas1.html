@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Landing Page Saya</title>
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body{
+            background:#f4f4f4;
+        }
+
+        /* Navbar */
+        nav{
+            background:#333;
+            color:white;
+            padding:15px 50px;
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+        }
+
+        nav ul{
+            list-style:none;
+            display:flex;
+        }
+
+        nav ul li{
+            margin-left:20px;
+        }
+
+        nav ul li a{
+            text-decoration:none;
+            color:white;
+            font-weight:bold;
+        }
+
+        nav ul li a:hover{
+            color:#00c3ff;
+        }
+
+        /* Hero Section */
+        .hero{
+            height:90vh;
+            background:linear-gradient(rgba(0,0,0,0.5),rgba(0,0,0,0.5)),
+            url("https://images.unsplash.com/photo-1498050108023-c5249f4df085");
+            background-size:cover;
+            background-position:center;
+            color:white;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            text-align:center;
+            flex-direction:column;
+        }
+
+        .hero h1{
+            font-size:50px;
+            margin-bottom:20px;
+        }
+
+        .hero p{
+            font-size:18px;
+            margin-bottom:25px;
+        }
+
+        .btn{
+            padding:12px 25px;
+            background:#00c3ff;
+            color:white;
+            text-decoration:none;
+            border-radius:5px;
+        }
+
+        .btn:hover{
+            background:#0099cc;
+        }
+
+        /* Section */
+        .container{
+            padding:60px 80px;
+            text-align:center;
+        }
+
+        .cards{
+            display:flex;
+            justify-content:center;
+            gap:30px;
+            margin-top:30px;
+        }
+
+        .card{
+            background:white;
+            padding:30px;
+            width:250px;
+            border-radius:10px;
+            box-shadow:0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        .card h3{
+            margin-bottom:10px;
+        }
+
+        /* Footer */
+        footer{
+            background:#333;
+            color:white;
+            text-align:center;
+            padding:20px;
+            margin-top:40px;
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- Navbar -->
+<nav>
+    <h2>Contoh Website</h2>
+    <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Service</a></li>
+        <li><a href="#">Contact</a></li>
+    </ul>
+</nav>
+
+<!-- Hero -->
+<section class="hero">
+    <h1>Selamat Datang di Website Adam Faizal</h1>
+    <p>Website untuk tugas HTML dan CSS</p>
+    <a href="#" class="btn">Pelajari Lebih Lanjut</a>
+</section>
+
+<!-- Content -->
+<section class="container">
+    <h2>Layanan Kami</h2>
+
+    <div class="cards">
+        <div class="card">
+            <h3>Web Design</h3>
+            <p>Membuat desain website modern dan responsif.</p>
+        </div>
+
+        <div class="card">
+            <h3>Web Development</h3>
+            <p>Mengembangkan website menggunakan teknologi terbaru.</p>
+        </div>
+
+        <div class="card">
+            <h3>SEO</h3>
+            <p>Meningkatkan visibilitas website di mesin pencari.</p>
+        </div>
+    </div>
+</section>
+
+<!-- Footer -->
+<footer>
+    <p>© 2026 MyWebsite | Dibuat untuk tugas HTML & CSS</p>
+</footer>
+
+</body>
+</html>
